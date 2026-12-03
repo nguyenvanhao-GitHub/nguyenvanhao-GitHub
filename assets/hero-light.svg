@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Nguyễn Văn Hảo — Java Spring Boot and NestJS Backend Engineer">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+
+    <linearGradient id="topAccentLight" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#E11D48"/>
+      <stop offset="80%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#16A34A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGradLight" x1="56" y1="86" x2="540" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="65%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+
+    <linearGradient id="coreStrokeLight" x1="742" y1="154" x2="1102" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+
+    <linearGradient id="coreFillLight" x1="742" y1="154" x2="1102" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+
+    <radialGradient id="glowRoseLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 40) rotate(130) scale(340 240)">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowSkyLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 290) rotate(-25) scale(380 220)">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowGreenLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 280) rotate(-10) scale(260 160)">
+      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#86EFAC" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGridLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#64748B" fill-opacity="0.18"/>
+    </pattern>
+
+    <clipPath id="cardClipLight">
+      <rect x="8" y="8" width="1184" height="304" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes flowDown {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    .flow-line {
+      stroke-dasharray: 5 7;
+      animation: flowDown 1.6s linear infinite;
+    }
+    .flow-line-slow {
+      stroke-dasharray: 4 8;
+      animation: flowDown 2.1s linear infinite;
+    }
+  </style>
+
+  <!-- Main Card Background -->
+  <g clip-path="url(#cardClipLight)">
+    <rect x="8" y="8" width="1184" height="304" rx="20" fill="url(#bgLight)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#dotGridLight)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glowRoseLight)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glowSkyLight)"/>
+    <rect x="8" y="8" width="1184" height="304" fill="url(#glowGreenLight)"/>
+    <rect x="8" y="8" width="1184" height="3" fill="url(#topAccentLight)"/>
+  </g>
+  <rect x="8.5" y="8.5" width="1183" height="303" rx="19.5" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- LEFT COLUMN: Identity & Focus -->
+  <!-- Status Pill -->
+  <rect x="52" y="38" width="260" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="70" cy="52" r="4.5" fill="#16A34A" class="pulse"/>
+  <text x="84" y="56" class="mono" font-size="11" font-weight="600" fill="#334155" letter-spacing="0.9">ENTERPRISE BACKEND ENGINEER</text>
+
+  <!-- Display Name -->
+  <text x="52" y="126" class="sans" font-size="46" font-weight="800" fill="url(#nameGradLight)" letter-spacing="-0.6">Nguyễn Văn Hảo</text>
+
+  <!-- Role Subtitle -->
+  <text x="52" y="164" class="sans" font-size="19.5" font-weight="700" fill="#E11D48">Java (Spring Boot) &amp; NestJS Backend Developer</text>
+
+  <!-- Concise Description -->
+  <text x="52" y="198" class="sans" font-size="14.5" fill="#475569">Architecting scalable APIs, clean modular backends, and enterprise</text>
+  <text x="52" y="220" class="sans" font-size="14.5" fill="#475569">full-stack &amp; ERP solutions engineered for security and performance.</text>
+
+  <!-- Capability Chips -->
+  <g transform="translate(52, 246)">
+    <rect x="0" y="0" width="166" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="16" cy="16" r="3.5" fill="#0284C7"/>
+    <text x="28" y="20.5" class="mono" font-size="11.5" font-weight="600" fill="#1E293B">Clean Architecture</text>
+
+    <rect x="178" y="0" width="152" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="194" cy="16" r="3.5" fill="#E11D48"/>
+    <text x="206" y="20.5" class="mono" font-size="11.5" font-weight="600" fill="#1E293B">RBAC &amp; Security</text>
+
+    <rect x="342" y="0" width="178" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="358" cy="16" r="3.5" fill="#16A34A"/>
+    <text x="370" y="20.5" class="mono" font-size="11.5" font-weight="600" fill="#1E293B">Redis &amp; DB Tuning</text>
+  </g>
+
+  <!-- RIGHT COLUMN: Animated Architecture Blueprint Card -->
+  <g>
+    <rect x="692" y="34" width="456" height="252" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <path d="M692.6 48C692.6 40.6 698.6 34.6 706 34.6H1134C1141.4 34.6 1147.4 40.6 1147.4 48V68H692.6V48Z" fill="#F1F5F9"/>
+    <line x1="692" y1="68" x2="1148" y2="68" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="712" cy="51" r="4.5" fill="#FF5F56"/>
+    <circle cx="728" cy="51" r="4.5" fill="#FFBD2E"/>
+    <circle cx="744" cy="51" r="4.5" fill="#27C93F"/>
+    <text x="762" y="55" class="mono" font-size="11.5" fill="#475569">architecture.blueprint.ts</text>
+    <rect x="1086" y="42" width="46" height="18" rx="9" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+    <circle cx="1097" cy="51" r="2.6" fill="#16A34A" class="pulse"/>
+    <text x="1104" y="54.5" class="mono" font-size="9.5" font-weight="700" fill="#15803D">LIVE</text>
+
+    <!-- Animated Flow Lines: Clients -> Core -->
+    <path d="M778 124 V140 C778 148 820 146 820 154" stroke="#E11D48" stroke-width="1.6" fill="none" class="flow-line"/>
+    <path d="M920 124 V154" stroke="#16A34A" stroke-width="1.6" fill="none" class="flow-line"/>
+    <path d="M1062 124 V140 C1062 148 1020 146 1020 154" stroke="#0284C7" stroke-width="1.6" fill="none" class="flow-line"/>
+
+    <!-- Animated Flow Lines: Core -> Data/Infra -->
+    <path d="M820 198 C820 208 778 206 778 220" stroke="#2563EB" stroke-width="1.6" fill="none" class="flow-line-slow"/>
+    <path d="M920 198 V220" stroke="#DC2626" stroke-width="1.6" fill="none" class="flow-line-slow"/>
+    <path d="M1020 198 C1020 208 1062 206 1062 220" stroke="#0891B2" stroke-width="1.6" fill="none" class="flow-line-slow"/>
+
+    <!-- Tier 1: Client / Interface Layer -->
+    <rect x="716" y="88" width="124" height="36" rx="8" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.1"/>
+    <text x="778" y="110" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#9F1239">Angular 18</text>
+
+    <rect x="858" y="88" width="124" height="36" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.1"/>
+    <text x="920" y="110" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#166534">Android PDA</text>
+
+    <rect x="1000" y="88" width="124" height="36" rx="8" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.1"/>
+    <text x="1062" y="110" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#075985">REST / WS</text>
+
+    <!-- Tier 2: Core Backend Engine -->
+    <rect x="738" y="154" width="364" height="44" rx="10" fill="url(#coreFillLight)" stroke="url(#coreStrokeLight)" stroke-width="1.8"/>
+    <text x="920" y="174" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#0F172A">Spring Boot  ·  NestJS  ·  API Gateway</text>
+    <text x="920" y="190" text-anchor="middle" class="mono" font-size="10" fill="#475569">Modular Monolith · RBAC · Token-Bucket Rate Limit</text>
+
+    <!-- Tier 3: Data & Infra -->
+    <rect x="716" y="220" width="124" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="778" y="238" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1E40AF">PostgreSQL</text>
+    <text x="778" y="251" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">MySQL · SQLSrv</text>
+
+    <rect x="858" y="220" width="124" height="38" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1"/>
+    <text x="920" y="238" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#991B1B">Redis Cache</text>
+    <text x="920" y="251" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Rate Limit · PubSub</text>
+
+    <rect x="1000" y="220" width="124" height="38" rx="8" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1"/>
+    <text x="1062" y="238" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#155E75">Docker · S3</text>
+    <text x="1062" y="251" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">GitHub Actions</text>
+  </g>
+</svg>

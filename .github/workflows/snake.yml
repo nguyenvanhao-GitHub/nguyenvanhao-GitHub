@@ -2,25 +2,31 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Chạy tự động mỗi 12 giờ
-  workflow_dispatch: # Cho phép bấm nút chạy thủ công
+    - cron: "0 */12 * * *" # Run automatically every 12 hours
+  workflow_dispatch: # Allow manual trigger from the Actions tab
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      
-      - name: Generate Snake
+      - uses: actions/checkout@v4
+
+      - name: Generate Contribution Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: nguyenvanhao-GitHub
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

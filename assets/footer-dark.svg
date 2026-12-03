@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" fill="none" role="img" aria-label="Footer — Nguyễn Văn Hảo">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" fill="none" role="img" aria-label="Footer — Nguyễn Văn Hảo">
   <defs>
-    <linearGradient id="footerGradDark" x1="0" y1="0" x2="1200" y2="84" gradientUnits="userSpaceOnUse">
+    <linearGradient id="footerGradDark" x1="0" y1="0" x2="900" y2="86" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1020"/>
       <stop offset="50%" stop-color="#111827"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
-    <linearGradient id="lineGradDark" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="lineGradDark" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#E0234E"/>
-      <stop offset="72%" stop-color="#6DB33F"/>
+      <stop offset="75%" stop-color="#6DB33F"/>
       <stop offset="100%" stop-color="#6DB33F" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="footerClipDark">
-      <rect x="8" y="6" width="1184" height="72" rx="14"/>
+      <rect x="6" y="6" width="888" height="74" rx="14"/>
     </clipPath>
   </defs>
   <style>
@@ -22,12 +22,12 @@
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
   </style>
   <g clip-path="url(#footerClipDark)">
-    <rect x="8" y="6" width="1184" height="72" rx="14" fill="url(#footerGradDark)"/>
-    <path d="M8 52 C220 22, 420 74, 620 46 C820 18, 1020 68, 1192 40 L1192 78 L8 78 Z" fill="#38BDF8" fill-opacity="0.06"/>
-    <path d="M8 62 C260 36, 480 78, 720 52 C920 30, 1080 70, 1192 50 L1192 78 L8 78 Z" fill="#E0234E" fill-opacity="0.06"/>
-    <rect x="8" y="6" width="1184" height="2" fill="url(#lineGradDark)"/>
+    <rect x="6" y="6" width="888" height="74" rx="14" fill="url(#footerGradDark)"/>
+    <path d="M6 54 C170 24, 320 76, 470 48 C620 20, 760 70, 894 42 L894 80 L6 80 Z" fill="#38BDF8" fill-opacity="0.06"/>
+    <path d="M6 64 C200 38, 360 78, 540 54 C690 32, 810 72, 894 52 L894 80 L6 80 Z" fill="#E0234E" fill-opacity="0.06"/>
+    <rect x="6" y="6" width="888" height="2.5" fill="url(#lineGradDark)"/>
   </g>
-  <rect x="8.5" y="6.5" width="1183" height="71" rx="13.5" stroke="#30363D" stroke-width="1"/>
-  <text x="600" y="38" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#E2E8F0">Built for Scale, Clarity &amp; Reliability  ·  Nguyễn Văn Hảo</text>
-  <text x="600" y="59" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">Java (Spring Boot)  ·  NestJS  ·  Angular  ·  PostgreSQL  ·  Redis  ·  Docker</text>
+  <rect x="6.5" y="6.5" width="887" height="73" rx="13.5" stroke="#30363D" stroke-width="1"/>
+  <text x="450" y="38" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#E2E8F0">Built for Scale, Clarity &amp; Reliability  ·  Nguyễn Văn Hảo</text>
+  <text x="450" y="62" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">Java (Spring Boot)  ·  NestJS  ·  Angular  ·  PostgreSQL  ·  Redis  ·  Docker</text>
 </svg>

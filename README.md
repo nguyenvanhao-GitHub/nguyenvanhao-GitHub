@@ -1,165 +1,85 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-light.svg" alt="Nguyễn Văn Hảo — Enterprise Backend Engineer" width="100%" />
-  </picture>
-</div>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=560&height=70&duration=4000&color=ED8B00&lines=Hi+There!+%F0%9F%91%8B;I'm+Nguyen+Van+Hao!;Java+Backend+Developer+%E2%98%95" alt="Typing SVG" />
+</h1>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=Building+Scalable+APIs+%26+Enterprise+Backends;Java+(Spring+Boot)+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+Redis;Clean+Architecture+%C2%B7+Modular+Monolith+%C2%B7+RBAC" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1100&color=E11D48&center=true&vCenter=true&width=600&height=40&lines=Building+Scalable+APIs+%26+Enterprise+Backends;Java+(Spring+Boot)+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+Redis;Clean+Architecture+%C2%B7+Modular+Monolith+%C2%B7+RBAC" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1100&color=E11D48&center=true&vCenter=true&width=600&height=40&lines=Building+Scalable+APIs+%26+Enterprise+Backends;Java+(Spring+Boot)+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+Redis;Clean+Architecture+%C2%B7+Modular+Monolith+%C2%B7+RBAC" alt="Typing tagline" />
-  </picture>
-</div>
-
-<div align="center">
-  <a href="mailto:haonguyen2004hy@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://github.com/nguyenvanhao-GitHub"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=nguyenvanhao-GitHub&style=for-the-badge&color=0284C7&label=VIEWS" alt="Profile Views" />
-</div>
-
----
-
-### 🧑‍💻 About Me
-
-```ts
-const engineer = {
-  name: "Nguyễn Văn Hảo",
-  role: "Backend & Full-Stack Engineer",
-  coreStack: [
-    "Java (Spring Boot)",
-    "NestJS",
-    "TypeScript",
-    "Angular",
-  ],
-  focus: [
-    "Enterprise Backend & Modular Monoliths",
-    "RESTful APIs, WebSockets & Metered SaaS",
-    "RBAC, Redis Rate Limiting & DB Tuning",
-    "ERP Integration & Offline Android PDA",
-  ],
-  currentlyBuilding: "Scalable Clean Architecture systems",
-  funFact: "My code runs faster than me ⚡",
-};
-```
-
----
-
-### 🚀 Featured Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nguyenvanhao-GitHub/smart-gate"><b>🚦 smart-gate</b></a>
-      <br/><sub>Smart Gate Management System · Monorepo</sub>
-      <br/><br/>
-      Border &amp; checkpoint lane routing and real-time monitoring system with CI/CD pipelines, interactive ECharts analytics, QR/barcode scanning, and S3/MinIO object storage.
-      <br/><br/>
-      <code>NestJS</code> <code>Angular 18</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>TypeORM</code> <code>ECharts</code> <code>S3/MinIO</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nguyenvanhao-GitHub/saas-api-platform"><b>⚡ saas-api-platform</b></a>
-      <br/><sub>Developer API Marketplace &amp; Metered Billing</sub>
-      <br/><br/>
-      Enterprise SaaS platform for packaging, metering, and billing APIs with API key rotation, Redis Token-Bucket rate limiting, subscription tiers, and VietQR dynamic banking.
-      <br/><br/>
-      <code>Java 17</code> <code>Spring Boot 3.3</code> <code>Angular 18</code> <code>PostgreSQL 16</code> <code>Redis 7</code> <code>Flyway</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nguyenvanhao-GitHub/warehouse-barcode-android"><b>📦 warehouse-barcode-android</b></a>
-      <br/><sub>Enterprise PDA Barcode/QR Warehouse App</sub>
-      <br/><br/>
-      Android PDA warehouse scanner directly integrated with SQL Server ERP (jTDS JDBC), featuring offline-first SQLite buffering, batch sync, audit trails, and configurable product flavors.
-      <br/><br/>
-      <code>Java</code> <code>Kotlin</code> <code>Android</code> <code>SQL Server</code> <code>SQLite</code> <code>JDBC</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nguyenvanhao-GitHub/bookstore"><b>📚 bookstore</b></a>
-      <br/><sub>E-Books Digital Library &amp; Commerce Platform</sub>
-      <br/><br/>
-      Multi-role digital &amp; print book marketplace (Customer · Publisher · Admin) built with Clean Layered MVC, HikariCP connection pooling, multi-criteria filtering, and VNPay/COD checkout.
-      <br/><br/>
-      <code>Java 17/21</code> <code>Jakarta EE 10</code> <code>MySQL</code> <code>HikariCP</code> <code>Maven</code> <code>Bootstrap 5</code>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠️ Tech Stack & Engineering Toolbox
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Ckotlin%2Chtml%2Ccss%2Cspring%2Cnestjs%2Cnodejs%2Cangular%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Csqlite%2Chibernate%2Cdocker%2Cgit%2Cgithubactions%2Cpostman%2Cmaven%2Candroidstudio&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Ckotlin%2Chtml%2Ccss%2Cspring%2Cnestjs%2Cnodejs%2Cangular%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Csqlite%2Chibernate%2Cdocker%2Cgit%2Cgithubactions%2Cpostman%2Cmaven%2Candroidstudio&perline=11&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Ckotlin%2Chtml%2Ccss%2Cspring%2Cnestjs%2Cnodejs%2Cangular%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Csqlite%2Chibernate%2Cdocker%2Cgit%2Cgithubactions%2Cpostman%2Cmaven%2Candroidstudio&perline=11&theme=light" alt="Tech Stack Icons" />
-  </picture>
-</div>
+<h3 align="center">A Java Backend Developer from Vietnam 🇻🇳</h3>
 
 <br/>
 
-| Layer | Technologies & Practices |
-| :--- | :--- |
-| **Backend & APIs** | `Java (Spring Boot, Jakarta EE)` · `NestJS` · `Node.js` · `RESTful API` · `Swagger / OpenAPI` · `Socket.io (WebSockets)` |
-| **Frontend & Mobile** | `Angular 18` · `TypeScript` · `Tailwind CSS` · `Bootstrap 5` · `Apache ECharts` · `Android (Java / Kotlin)` |
-| **Data, ORM & Cache** | `PostgreSQL` · `MySQL` · `SQL Server` · `SQLite` · `Redis` · `Hibernate / Spring Data JPA` · `TypeORM` · `Flyway` · `HikariCP` |
-| **Architecture & DevOps** | `Clean Architecture` · `Modular Monolith` · `RBAC & Rate Limiting` · `Docker` · `S3 / MinIO` · `GitHub Actions` · `Postman` |
+<img align="right" height="150" src="https://media0.giphy.com/media/oFYKw5OTZBZzVONpUh/200.gif" alt="coding gif" />
 
----
+- 🔭 I’m currently working on **Enterprise Java & Spring Boot Backend Systems**
 
-### 📊 GitHub Analytics & Contributions
+- 🌱 I’m currently learning **Microservices, Docker, K8s Deployment & JVM Performance**
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nguyenvanhao-GitHub&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nguyenvanhao-GitHub&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nguyenvanhao-GitHub&theme=default" width="96%" alt="GitHub Contribution Overview" />
-  </picture>
-</div>
+- 💬 Ask me about **Java, Spring Boot, Hibernate/JPA, PostgreSQL, Redis... or anything [here](https://github.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/issues)**
 
-<br/>
+- ⚡ Fun fact **My code runs faster than me**
+
+<br clear="both"/>
+
+###
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nguyenvanhao-GitHub&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nguyenvanhao-GitHub&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nguyenvanhao-GitHub&theme=default" width="47.5%" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nguyenvanhao-GitHub&theme=github_dark&utcOffset=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nguyenvanhao-GitHub&theme=default&utcOffset=7" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nguyenvanhao-GitHub&theme=default&utcOffset=7" width="47.5%" alt="Productive Time (UTC+7)" />
-  </picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" title="Java" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="Spring Boot" title="Spring Boot" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" height="40" alt="Hibernate JPA" title="Hibernate JPA" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" height="40" alt="Apache Maven" title="Apache Maven" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" alt="MySQL" title="MySQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" height="40" alt="Redis" title="Redis" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" title="SQL Server" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" title="Git" />
 </div>
 
-<br/>
+###
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nguyenvanhao-GitHub&background=0D1117&border=30363D&stroke=30363D&ring=E0234E&fire=E0234E&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=10&date_format=j%20M%5B%20Y%5D" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=nguyenvanhao-GitHub&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=E11D48&fire=E11D48&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&border_radius=10&date_format=j%20M%5B%20Y%5D" />
-    <img src="https://streak-stats.demolab.com?user=nguyenvanhao-GitHub&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=E11D48&fire=E11D48&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
-  </picture>
+  <a href="mailto:haonguyen2004hy@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" /></a>&nbsp;
+  <a href="https://github.com/nguyenvanhao-GitHub" target="_blank"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="GitHub" /></a>&nbsp;
+  <a href="https://github.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/issues" target="_blank"><img src="https://img.shields.io/static/v1?message=Ask+Me&logo=openjdk&label=&color=ED8B00&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Ask Me" /></a>
 </div>
 
-<br/>
+###
+
+<div align="center">
+
+☕ **Featured Java Projects:**
+[**saas-api-platform**](https://github.com/nguyenvanhao-GitHub/saas-api-platform) *(Spring Boot 3 · Redis · PostgreSQL)* ·
+[**warehouse-barcode-android**](https://github.com/nguyenvanhao-GitHub/warehouse-barcode-android) *(Java · SQL Server ERP · SQLite)* ·
+[**bookstore**](https://github.com/nguyenvanhao-GitHub/bookstore) *(Jakarta EE 10 · HikariCP · MySQL)*
+
+</div>
+
+###
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nguyenvanhao-GitHub&theme=dracula" height="155" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=nguyenvanhao-GitHub&theme=dracula&hide_border=false&date_format=j%20M%5B%20Y%5D" height="155" alt="GitHub Streak" />
+</div>
+
+###
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
+    <img src="https://raw.githubusercontent.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
   </picture>
 </div>
 
-<br/>
+###
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img src="./assets/footer-light.svg" alt="Built for Scale, Clarity & Reliability — Nguyễn Văn Hảo" width="100%" />
-  </picture>
+  <img src="https://komarev.com/ghpvc/?username=nguyenvanhao-GitHub&style=for-the-badge&color=ED8B00&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="248" viewBox="0 0 854 248" fill="none" role="img" aria-label="Animated Java Backend Architecture Data Pipeline">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="854" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#282A36"/>
+      <stop offset="100%" stop-color="#1E1F29"/>
+    </linearGradient>
+    <linearGradient id="archAccent" x1="0" y1="0" x2="854" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="50%" stop-color="#BD93F9"/>
+      <stop offset="100%" stop-color="#50FA7B"/>
+    </linearGradient>
+    <linearGradient id="gwStroke" x1="232" y1="92" x2="388" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="50%" stop-color="#BD93F9"/>
+      <stop offset="100%" stop-color="#FF79C6"/>
+    </linearGradient>
+    <pattern id="archGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#6272A4" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="archClip">
+      <rect x="4" y="4" width="846" height="240" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    .wire {
+      stroke-dasharray: 5 7;
+      animation: dashFlow 1.4s linear infinite;
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#archClip)">
+    <rect x="4" y="4" width="846" height="240" rx="14" fill="url(#archBg)"/>
+    <rect x="4" y="4" width="846" height="240" fill="url(#archGrid)"/>
+    <rect x="4" y="4" width="846" height="34" fill="#21222C"/>
+    <rect x="4" y="4" width="846" height="2.5" fill="url(#archAccent)"/>
+    <line x1="4" y1="38" x2="850" y2="38" stroke="#44475A" stroke-width="1"/>
+  </g>
+  <rect x="4.5" y="4.5" width="845" height="239" rx="13.5" stroke="#44475A" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="24" y="25" class="mono" font-size="11.5" font-weight="700" fill="#8BE9FD" letter-spacing="0.8">LIVE BACKEND ARCHITECTURE · REAL-TIME DATA FLOW</text>
+  <rect x="728" y="12" width="106" height="19" rx="9.5" fill="#282A36" stroke="#36BCF7" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="741" cy="21.5" r="3" fill="#36BCF7" class="pulse"/>
+  <text x="750" y="25" class="mono" font-size="9.5" font-weight="700" fill="#36BCF7">ACTIVE FLOW</text>
+
+  <!-- CIRCUIT WIRES: Col 1 -> Col 2 -->
+  <path d="M170 82 C202 82 200 116 232 116" stroke="#36BCF7" stroke-opacity="0.65" stroke-width="1.6" fill="none" class="wire"/>
+  <path d="M170 136 H232" stroke="#50FA7B" stroke-opacity="0.65" stroke-width="1.6" fill="none" class="wire"/>
+  <path d="M170 190 C202 190 200 156 232 156" stroke="#FF79C6" stroke-opacity="0.65" stroke-width="1.6" fill="none" class="wire"/>
+
+  <!-- CIRCUIT WIRES: Col 2 -> Col 3 -->
+  <path d="M388 122 C418 122 420 98 450 98" stroke="#50FA7B" stroke-opacity="0.7" stroke-width="1.7" fill="none" class="wire"/>
+  <path d="M388 150 C418 150 420 174 450 174" stroke="#FF79C6" stroke-opacity="0.7" stroke-width="1.7" fill="none" class="wire"/>
+
+  <!-- CIRCUIT WIRES: Col 3 -> Col 4 -->
+  <path d="M614 90 C646 90 644 82 676 82" stroke="#8BE9FD" stroke-opacity="0.7" stroke-width="1.6" fill="none" class="wire"/>
+  <path d="M614 106 C646 106 644 136 676 136" stroke="#FFB86C" stroke-opacity="0.7" stroke-width="1.6" fill="none" class="wire"/>
+  <path d="M614 166 C646 166 644 136 676 136" stroke="#FFB86C" stroke-opacity="0.6" stroke-width="1.5" fill="none" class="wire"/>
+  <path d="M614 182 C646 182 644 190 676 190" stroke="#BD93F9" stroke-opacity="0.7" stroke-width="1.6" fill="none" class="wire"/>
+
+  <!-- ANIMATED NEON DATA PACKETS (SMIL animateMotion) -->
+  <circle r="3.8" fill="#36BCF7">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M170 82 C202 82 200 116 232 116"/>
+  </circle>
+  <circle r="3.8" fill="#50FA7B">
+    <animateMotion dur="1.7s" begin="0.4s" repeatCount="indefinite" path="M170 136 H232"/>
+  </circle>
+  <circle r="3.8" fill="#FF79C6">
+    <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite" path="M170 190 C202 190 200 156 232 156"/>
+  </circle>
+  <circle r="4" fill="#50FA7B">
+    <animateMotion dur="1.8s" begin="0.2s" repeatCount="indefinite" path="M388 122 C418 122 420 98 450 98"/>
+  </circle>
+  <circle r="4" fill="#FF79C6">
+    <animateMotion dur="2.0s" begin="0.9s" repeatCount="indefinite" path="M388 150 C418 150 420 174 450 174"/>
+  </circle>
+  <circle r="3.8" fill="#8BE9FD">
+    <animateMotion dur="1.9s" begin="0.3s" repeatCount="indefinite" path="M614 90 C646 90 644 82 676 82"/>
+  </circle>
+  <circle r="3.8" fill="#FFB86C">
+    <animateMotion dur="2.0s" begin="0.7s" repeatCount="indefinite" path="M614 106 C646 106 644 136 676 136"/>
+  </circle>
+  <circle r="3.8" fill="#BD93F9">
+    <animateMotion dur="2.1s" begin="1.1s" repeatCount="indefinite" path="M614 182 C646 182 644 190 676 190"/>
+  </circle>
+
+  <!-- COL 1: CLIENTS -->
+  <g>
+    <rect x="24" y="62" width="146" height="40" rx="9" fill="#21222C" stroke="#36BCF7" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="97" y="80" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F8F8F2">Web / Angular</text>
+    <text x="97" y="94" text-anchor="middle" class="mono" font-size="9" fill="#8BE9FD">SPA &amp; Portal</text>
+
+    <rect x="24" y="116" width="146" height="40" rx="9" fill="#21222C" stroke="#50FA7B" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="97" y="134" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F8F8F2">Android PDA</text>
+    <text x="97" y="148" text-anchor="middle" class="mono" font-size="9" fill="#50FA7B">Barcode · Offline</text>
+
+    <rect x="24" y="170" width="146" height="40" rx="9" fill="#21222C" stroke="#FF79C6" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="97" y="188" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F8F8F2">REST / Socket</text>
+    <text x="97" y="202" text-anchor="middle" class="mono" font-size="9" fill="#FF79C6">JSON &amp; Realtime</text>
+  </g>
+
+  <!-- COL 2: API GATEWAY & SECURITY -->
+  <g>
+    <rect x="232" y="92" width="156" height="88" rx="12" fill="#21222C" stroke="url(#gwStroke)" stroke-width="1.8"/>
+    <circle cx="372" cy="108" r="3.5" fill="#50FA7B" class="pulse"/>
+    <text x="310" y="124" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#36BCF7">API GATEWAY</text>
+    <text x="310" y="143" text-anchor="middle" class="mono" font-size="10" fill="#F8F8F2">JWT · RBAC Auth</text>
+    <text x="310" y="160" text-anchor="middle" class="mono" font-size="9.5" fill="#BD93F9">Token-Bucket Limit</text>
+  </g>
+
+  <!-- COL 3: CORE SERVICES -->
+  <g>
+    <rect x="450" y="70" width="164" height="56" rx="10" fill="#21222C" stroke="#50FA7B" stroke-opacity="0.8" stroke-width="1.4"/>
+    <text x="532" y="94" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#50FA7B">Spring Boot 3</text>
+    <text x="532" y="112" text-anchor="middle" class="mono" font-size="9.8" fill="#F8F8F2">Java 21 · Hibernate JPA</text>
+
+    <rect x="450" y="146" width="164" height="56" rx="10" fill="#21222C" stroke="#FF79C6" stroke-opacity="0.8" stroke-width="1.4"/>
+    <text x="532" y="170" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FF79C6">NestJS Engine</text>
+    <text x="532" y="188" text-anchor="middle" class="mono" font-size="9.8" fill="#F8F8F2">TypeScript · TypeORM</text>
+  </g>
+
+  <!-- COL 4: DATA & INFRA -->
+  <g>
+    <rect x="676" y="62" width="154" height="40" rx="9" fill="#21222C" stroke="#8BE9FD" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="753" y="80" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#8BE9FD">PostgreSQL</text>
+    <text x="753" y="94" text-anchor="middle" class="mono" font-size="9" fill="#F8F8F2">MySQL · SQL Server</text>
+
+    <rect x="676" y="116" width="154" height="40" rx="9" fill="#21222C" stroke="#FFB86C" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="753" y="134" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#FFB86C">Redis 7 Cache</text>
+    <text x="753" y="148" text-anchor="middle" class="mono" font-size="9" fill="#F8F8F2">Session · Pub/Sub</text>
+
+    <rect x="676" y="170" width="154" height="40" rx="9" fill="#21222C" stroke="#BD93F9" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="753" y="188" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#BD93F9">Docker · S3</text>
+    <text x="753" y="202" text-anchor="middle" class="mono" font-size="9" fill="#F8F8F2">GitHub Actions CI</text>
+  </g>
+</svg>

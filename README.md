@@ -64,7 +64,27 @@
 </div>
 
 <div align="center">
+  <img src="./assets/tech-marquee.svg" width="100%" alt="Infinite Animated Tech Stack Marquee" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="./assets/java-terminal.svg" width="100%" alt="Animated Java Spring Boot Live Console" />
+</div>
+
+<div align="center">
+  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated Neon Divider" />
+</div>
+
+<div align="center">
+  <img src="./assets/java-architecture.svg" width="100%" alt="Animated Java Backend Architecture Data Pipeline" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/skill-galaxy.svg" width="100%" alt="Animated Engineering Skill Bars and Orbiting Java Tech Galaxy" />
 </div>
 
 <div align="center">
@@ -95,6 +115,10 @@
 </div>
 
 <br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=16&duration=3200&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&height=34&lines=%E2%9A%A1+Clean+Architecture+%C2%B7+Modular+Monolith+%C2%B7+High+Throughput;%F0%9F%9A%80+Java+21+%2B+Spring+Boot+3+%2B+PostgreSQL+%2B+Redis+%2B+Docker;%F0%9F%94%A5+Turning+Coffee+Into+Scalable+Backend+APIs+Every+Day!" alt="Animated Tech Motto Ticker" />
+</div>
 
 <div align="center">
   <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dracula&animation=grow_out_in&layout=default" width="76%" alt="Animated Developer Quote" />

@@ -2,23 +2,30 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=560&height=70&duration=4000&color=ED8B00&lines=Hi+There!+%F0%9F%91%8B;I'm+Nguyen+Van+Hao!;Java+Backend+Developer+%E2%98%95" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">A Java Backend Developer from Vietnam 🇻🇳</h3>
+<h3 align="center">
+  A Java Backend Developer from Vietnam 🇻🇳
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="26" alt="waving hand" />
+</h3>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider" />
+</div>
 
 <br/>
 
-<img align="right" height="150" src="https://media0.giphy.com/media/oFYKw5OTZBZzVONpUh/200.gif" alt="coding gif" />
+<div align="center">
 
-- 🔭 I’m currently working on **Enterprise Java & Spring Boot Backend Systems**
+🔭 I’m currently working on **Enterprise Java & Spring Boot Backend Systems**
 
-- 🌱 I’m currently learning **Microservices, Docker, K8s Deployment & JVM Performance**
+🌱 I’m currently learning **Docker, K8s Deployment, Microservices**
 
-- 💬 Ask me about **Java, Spring Boot, Hibernate/JPA, PostgreSQL, Redis... or anything [here](https://github.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/issues)**
+💬 Ask me about **Java, Spring Boot, Hibernate/JPA, PostgreSQL, Redis... or anything [here](https://github.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/issues)**
 
-- ⚡ Fun fact **My code runs faster than me**
+⚡ Fun fact **My code runs faster than me**
 
-<br clear="both"/>
+</div>
 
-###
+<br/>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" title="Java" />
@@ -44,21 +51,22 @@
 
 ###
 
+<img align="left" height="150" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="developer coding animation" />
+<img align="right" height="150" src="https://media0.giphy.com/media/oFYKw5OTZBZzVONpUh/200.gif" alt="coding penguin gif" />
+
+<br/>
+<br/>
+
 <div align="center">
   <a href="mailto:haonguyen2004hy@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" /></a>&nbsp;
   <a href="https://github.com/nguyenvanhao-GitHub" target="_blank"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="GitHub" /></a>&nbsp;
   <a href="https://github.com/nguyenvanhao-GitHub/nguyenvanhao-GitHub/issues" target="_blank"><img src="https://img.shields.io/static/v1?message=Ask+Me&logo=openjdk&label=&color=ED8B00&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Ask Me" /></a>
 </div>
 
-###
+<br clear="both"/>
 
 <div align="center">
-
-☕ **Featured Java Projects:**
-[**saas-api-platform**](https://github.com/nguyenvanhao-GitHub/saas-api-platform) *(Spring Boot 3 · Redis · PostgreSQL)* ·
-[**warehouse-barcode-android**](https://github.com/nguyenvanhao-GitHub/warehouse-barcode-android) *(Java · SQL Server ERP · SQLite)* ·
-[**bookstore**](https://github.com/nguyenvanhao-GitHub/bookstore) *(Jakarta EE 10 · HikariCP · MySQL)*
-
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider" />
 </div>
 
 ###
@@ -82,4 +90,8 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=nguyenvanhao-GitHub&style=for-the-badge&color=ED8B00&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6DB33F,100:ED8B00&height=100&section=footer&animation=twinkling" width="100%" alt="Animated Wave Footer" />
 </div>

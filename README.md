@@ -59,7 +59,32 @@
 
 <br clear="both"/>
 
-###
+<div align="center">
+  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated Neon Divider" />
+</div>
+
+<div align="center">
+  <img src="./assets/java-terminal.svg" width="100%" alt="Animated Java Spring Boot Live Console" />
+</div>
+
+<div align="center">
+  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated Neon Divider" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nguyenvanhao-GitHub&theme=dracula" width="96%" alt="Contribution Activity Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nguyenvanhao-GitHub&theme=dracula" width="47.5%" alt="Top Languages by Commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nguyenvanhao-GitHub&theme=dracula&utcOffset=7" width="47.5%" alt="Productive Time UTC+7" />
+</div>
+
+<div align="center">
+  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated Neon Divider" />
+</div>
 
 <div align="center">
   <picture>
@@ -69,8 +94,18 @@
   </picture>
 </div>
 
-###
+<br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nguyenvanhao-GitHub&style=flat-square&color=blue" alt="Profile Views" />
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dracula&animation=grow_out_in&layout=default" width="76%" alt="Animated Developer Quote" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=nguyenvanhao-GitHub&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,50:6272A4,100:36BCF7&height=115&section=footer&text=Thanks%20for%20visiting!%20Keep%20Coding%20%E2%98%95&fontSize=20&fontColor=F8F8F2&fontAlignY=72&animation=twinkling" width="100%" alt="Animated Wave Footer" />
 </div>

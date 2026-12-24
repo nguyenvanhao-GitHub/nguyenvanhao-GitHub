@@ -2,73 +2,73 @@
   "username": "nguyenvanhao-GitHub",
   "shortName": "VAN HAO",
   "fullName": "Nguyễn Văn Hảo",
-  "role": "Java Backend Developer crafting scalable Spring Boot & API systems",
+  "role": "Fullstack Developer (Node.js / Angular) · NestJS & PostgreSQL",
   "location": "Hanoi, Vietnam",
   "photo": "profile/photo.jpg",
   "about": [
     {
-      "message": "building Enterprise Java & Spring Boot Backend Systems",
-      "date": "today"
+      "message": "building SaaS API Platform & Lot Inventory (NestJS, Angular, Next.js)",
+      "date": "12/2026"
     },
     {
-      "message": "learning Docker, Kubernetes & Microservices architecture",
-      "date": "this week"
+      "message": "developed ITSS/ITSM & Smart-Gate systems with NestJS, Angular, PostgreSQL",
+      "date": "06–12/2026"
     },
     {
-      "message": "shipped QuanLyDuAn — Java Swing MVC + TCP Socket app",
-      "date": "last month"
+      "message": "interned as Frontend Developer at TCSOFT building responsive web UIs",
+      "date": "09–11/2025"
     },
     {
-      "message": "started coding Java, JDBC & clean backend systems",
-      "date": "2024"
+      "message": "graduated in Software Engineering (GPA 3.32/4.0, Good Honors)",
+      "date": "2022–2026"
     }
   ],
   "stack": [
-    { "name": "Java", "icon": "java" },
-    { "name": "Spring Boot", "icon": "springboot" },
     { "name": "TypeScript", "icon": "typescript" },
     { "name": "JavaScript", "icon": "javascript" },
-    { "name": "HTML5", "icon": "html5" },
-    { "name": "CSS3", "icon": "css" },
-    { "name": "MySQL", "icon": "mysql" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Redis", "icon": "redis" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Kubernetes", "icon": "kubernetes" },
-    { "name": "Git", "icon": "git" },
     { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Android", "icon": "android" },
-    { "name": "Maven", "icon": "apachemaven" },
-    { "name": "Linux", "icon": "linux" }
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "RabbitMQ", "icon": "rabbitmq" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Jest", "icon": "jest" },
+    { "name": "GitHub Actions", "icon": "githubactions" }
   ],
   "projects": [
     {
-      "name": "QuanLyDuAn",
-      "url": "https://github.com/nguyenvanhao-GitHub/QuanLyDuAn",
-      "description": "Java Swing project manager with MVC, JDBC storage & real-time TCP socket chat.",
-      "language": "Java",
-      "tags": ["Java Swing", "JDBC", "TCP Socket"]
-    },
-    {
       "name": "saas-api-platform",
       "url": "https://github.com/nguyenvanhao-GitHub/saas-api-platform",
-      "description": "Multi-tenant SaaS backend API platform engineered in TypeScript.",
+      "description": "Multi-tenant API Gateway with Redis rate limiting, RBAC, billing & transactional webhooks.",
       "language": "TypeScript",
-      "tags": ["REST API", "SaaS", "Backend"]
+      "tags": ["NestJS", "Angular", "Redis"]
     },
     {
-      "name": "warehouse-barcode-android",
-      "url": "https://github.com/nguyenvanhao-GitHub/warehouse-barcode-android",
-      "description": "Android barcode scanner app for real-time warehouse inventory tracking.",
-      "language": "Java",
-      "tags": ["Android", "Barcode", "Inventory"]
+      "name": "lot-inventory",
+      "url": "https://github.com/nguyenvanhao-GitHub/lot-inventory",
+      "description": "Lot-based inventory system with FEFO picking, QR scanning, RabbitMQ outbox & row locking.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "Next.js", "RabbitMQ"]
     },
     {
       "name": "smart-gate",
       "url": "https://github.com/nguyenvanhao-GitHub/smart-gate",
-      "description": "Automated smart gate control and access monitoring dashboard.",
+      "description": "Digital border-gate platform for vehicle dispatch, ECharts analytics & QR/Barcode scanning.",
       "language": "TypeScript",
-      "tags": ["IoT", "Automation", "Web"]
+      "tags": ["NestJS", "Angular", "TypeORM"]
+    },
+    {
+      "name": "QuanLyDuAn",
+      "url": "https://github.com/nguyenvanhao-GitHub/QuanLyDuAn",
+      "description": "Java Swing project manager with MVC, JDBC storage & real-time TCP socket notifications.",
+      "language": "Java",
+      "tags": ["Java", "JDBC", "TCP Socket"]
     }
   ],
   "links": [
@@ -80,8 +80,8 @@
     },
     {
       "name": "Email",
-      "handle": "haonguyen2004hy@gmail.com",
-      "url": "mailto:haonguyen2004hy@gmail.com",
+      "handle": "nvhao.dev@gmail.com",
+      "url": "mailto:nvhao.dev@gmail.com",
       "icon": "gmail"
     },
     {
